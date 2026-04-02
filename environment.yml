@@ -1,0 +1,13 @@
+name: ddpm-demo
+channels:
+  - nvidia
+  - pytorch
+  - defaults
+dependencies:
+  - python=3.10
+  - pytorch=2.5
+  - torchvision=0.20
+  - pytorch-cuda=12.1
+  - matplotlib>=3.8
+  - tqdm>=4.66
+  - pip

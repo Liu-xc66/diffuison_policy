@@ -1,0 +1,22 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual envs
+.venv/
+venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+
+# Data and training artifacts
+data/
+outputs_better/
+*.pt
+
+# OS files
+.DS_Store
+Thumbs.db
